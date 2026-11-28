@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://br1zz1713.github.io/my-portfolio/">
-    <img src="./assets/header.svg" alt="Yevhen Berezanskyi - Systems, Automation & Full-Stack Engineer" width="100%" />
+    <img src="./assets/header.svg?v=2" alt="Yevhen Berezanskyi - Systems, Automation & Full-Stack Engineer" width="100%" />
   </a>
 </p>
 
