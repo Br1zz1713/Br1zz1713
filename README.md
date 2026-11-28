@@ -1,58 +1,47 @@
-# Hi, I'm Yevhen 👋
+<p align="center">
+  <a href="https://br1zz1713.github.io/my-portfolio/">
+    <img src="./assets/header.svg" alt="Yevhen Berezanskyi - Systems, Automation & Full-Stack Engineer" width="100%" />
+  </a>
+</p>
 
-### 🟢 Open to work — Available for freelance contracts right now
+### Selected Production Work
 
-Full Stack JavaScript Developer specializing in AI-powered SaaS products.  
-I build fast, clean, production-ready web applications.
-
----
-
-### 🚀 What I just shipped
-
-**[PropText.ai](https://prop-text-ai.vercel.app)** — AI SaaS platform with:
-- Google Gemini API integration
-- Stripe subscription billing
-- Supabase auth & database
-- Deployed on Vercel
-
----
-
-### 🛠 My Stack
-
-**Frontend**  
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-
-**Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000?style=flat&logo=express&logoColor=white)
-
-**Integrations & Tools**  
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat&logo=vercel&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat&logo=google&logoColor=white)
+| System | Stack | Scope & Result |
+| :--- | :--- | :--- |
+| **[PropText.ai](https://prop-text-ai.vercel.app)** | `Next.js` `TypeScript` `Gemini API` `Stripe` `Supabase` | AI SaaS platform for real estate copywriting with subscription billing and production Vercel deploy. |
+| **Slot Monitoring & Booking Platforms** | `Python` `FastAPI` `Playwright` `SQLite` `Telegram` | 24/7 queue monitoring engines, operator admin panels, GDPR intake flows, and resilient proxy routing. |
+| **E-Commerce Catalog & Feed Sync** | `Python` `Horoshop API` `XML/JSON` `Vercel` | Automated price, stock, and promo synchronization pipelines for retail stores and Monobank Market feeds. |
+| **TON Jetton Protocol (Volya)** | `Tact` `TypeScript` `Ston.fi v2` `Linux VPS` | Mainnet smart contracts (Anti-Whale, Burn, Time-Lock), DEX pool integration, and automated dividend cron. |
+| **Arbitrum Cross-DEX Stream Engine** | `Rust` `Tokio` `Solidity` `Hetzner Dedicated` | Low-latency Arbitrum One tick streaming (Uniswap V3 / Camelot V3), fixed-point math, and systemd sandboxing. |
 
 ---
 
-### 📊 GitHub Stats
+### Core Stack
 
-![Yevhen's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Br1zz1713&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Br1zz1713&layout=compact&theme=tokyonight&hide_border=true)
+**Backend & Systems**  
+![Python](https://img.shields.io/badge/Python-121418?style=flat&logo=python&logoColor=F3F4F6)
+![FastAPI](https://img.shields.io/badge/FastAPI-121418?style=flat&logo=fastapi&logoColor=F3F4F6)
+![Rust](https://img.shields.io/badge/Rust-121418?style=flat&logo=rust&logoColor=F3F4F6)
+![Node.js](https://img.shields.io/badge/Node.js-121418?style=flat&logo=nodedotjs&logoColor=F3F4F6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121418?style=flat&logo=postgresql&logoColor=F3F4F6)
+![SQLite](https://img.shields.io/badge/SQLite-121418?style=flat&logo=sqlite&logoColor=F3F4F6)
+
+**Frontend & Web**  
+![Next.js](https://img.shields.io/badge/Next.js-121418?style=flat&logo=nextdotjs&logoColor=F3F4F6)
+![React](https://img.shields.io/badge/React-121418?style=flat&logo=react&logoColor=F3F4F6)
+![TypeScript](https://img.shields.io/badge/TypeScript-121418?style=flat&logo=typescript&logoColor=F3F4F6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-121418?style=flat&logo=tailwindcss&logoColor=F3F4F6)
+
+**Automation, Web3 & Infrastructure**  
+![Playwright](https://img.shields.io/badge/Playwright-121418?style=flat&logo=playwright&logoColor=F3F4F6)
+![Telegram](https://img.shields.io/badge/Telegram_Bots-121418?style=flat&logo=telegram&logoColor=F3F4F6)
+![Solidity](https://img.shields.io/badge/Solidity-121418?style=flat&logo=solidity&logoColor=F3F4F6)
+![TON](https://img.shields.io/badge/TON_%2F_Tact-121418?style=flat&logo=ton&logoColor=F3F4F6)
+![Docker](https://img.shields.io/badge/Docker-121418?style=flat&logo=docker&logoColor=F3F4F6)
+![Linux](https://img.shields.io/badge/Linux-121418?style=flat&logo=linux&logoColor=F3F4F6)
 
 ---
 
-### 📬 Let's work together
+### Links & Contact
 
-| | |
-|---|---|
-| 🌐 Portfolio | [br1zz1713.github.io/my-portfolio](https://br1zz1713.github.io/my-portfolio/) |
-| 💼 LinkedIn | [linkedin.com/in/eugenebr1zz](https://www.linkedin.com/in/eugenebr1zz/) |
-| 💬 Telegram | [@eugene_br1zz](https://t.me/eugene_br1zz) |
-| 📧 Email | berezanskyi09@gmail.com |
-
-> **Available for:** Fixed-price projects · Hourly contracts · SaaS development · AI integrations
+[Portfolio & Cases](https://br1zz1713.github.io/my-portfolio/) · [Freelancehunt](https://freelancehunt.com/freelancer/berezanskyi09.html) · [LinkedIn](https://www.linkedin.com/in/eugenebr1zz/) · [Telegram](https://t.me/eugene_br1zz) · `berezanskyi09@gmail.com`
