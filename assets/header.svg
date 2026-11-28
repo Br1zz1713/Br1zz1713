@@ -22,10 +22,10 @@
   <text x="40" y="30" text-anchor="middle" fill="#0B0C0E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Y</text>
   <text x="64" y="29" fill="#E5E7EB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">YEVHEN BEREZANSKYI</text>
 
-  <!-- Status pill -->
-  <rect x="650" y="13" width="222" height="24" rx="12" fill="#22C55E" fill-opacity="0.09" stroke="#22C55E" stroke-opacity="0.30"/>
-  <circle cx="666" cy="25" r="3.5" fill="#22C55E"/>
-  <text x="678" y="29" fill="#D1FAE5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="500">Open to engineering contracts</text>
+  <!-- Status pill (strict monochrome) -->
+  <rect x="650" y="13" width="222" height="24" rx="12" fill="#121418" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <circle cx="666" cy="25" r="3" fill="#E5E7EB"/>
+  <text x="678" y="29" fill="#CBD1DC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="500">Open to engineering contracts</text>
 
   <!-- Main headline -->
   <text x="28" y="95" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.6">Systems, Automation &amp; Full-Stack Engineer</text>
